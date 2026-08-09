@@ -79,7 +79,7 @@ Raspberry Pi、USBカメラ、7インチタッチパネルを組み合わせた�
 
 ### 2. KiiReader — 文章読み上げアプリ
 
-![KiiReaderの画面イメージ](images/kii-reader-screen.svg)
+![KiiReaderのプレイヤー画面](images/kii-reader-screen.png)
 
 #### 概要
 
