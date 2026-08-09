@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Raspberry Pi構成図 差し替え枠</title>
+  <desc id="desc">顔認証勤怠システムの公開用構成図プレースホルダー</desc>
+  <rect width="1280" height="720" fill="#f6f8fa"/>
+  <text x="640" y="84" text-anchor="middle" fill="#1f2328" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="36" font-weight="700">Raspberry Pi システム構成</text>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" text-anchor="middle">
+    <rect x="80" y="250" width="230" height="150" rx="24" fill="#ffffff" stroke="#0969da" stroke-width="4"/>
+    <text x="195" y="316" fill="#0969da" font-size="28" font-weight="700">USBカメラ</text>
+    <text x="195" y="358" fill="#59636e" font-size="21">顔を撮影</text>
+    <rect x="525" y="190" width="230" height="270" rx="28" fill="#fff8c5" stroke="#bf8700" stroke-width="5"/>
+    <text x="640" y="286" fill="#7d4e00" font-size="30" font-weight="700">Raspberry Pi</text>
+    <text x="640" y="336" fill="#59636e" font-size="21">顔認証・記録</text>
+    <text x="640" y="372" fill="#59636e" font-size="21">画面・音声・DB</text>
+    <rect x="970" y="160" width="230" height="150" rx="24" fill="#ffffff" stroke="#1f883d" stroke-width="4"/>
+    <text x="1085" y="226" fill="#1f883d" font-size="27" font-weight="700">タッチ画面</text>
+    <text x="1085" y="268" fill="#59636e" font-size="21">利用者操作</text>
+    <rect x="970" y="390" width="230" height="150" rx="24" fill="#ffffff" stroke="#8250df" stroke-width="4"/>
+    <text x="1085" y="456" fill="#8250df" font-size="27" font-weight="700">管理画面</text>
+    <text x="1085" y="498" fill="#59636e" font-size="21">PC・タブレット</text>
+  </g>
+  <g fill="none" stroke="#8c959f" stroke-width="5" marker-end="url(#arrow)">
+    <path d="M310 325 H505"/>
+    <path d="M775 280 H950"/>
+    <path d="M775 390 C865 390 865 465 950 465"/>
+  </g>
+  <defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 Z" fill="#8c959f"/></marker></defs>
+  <text x="640" y="630" text-anchor="middle" fill="#8c959f" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="20">PLACEHOLDER • 同名ファイルへ差し替え可能</text>
+</svg>
+
