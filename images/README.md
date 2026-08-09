@@ -5,7 +5,7 @@
 
 ## ファイル一覧
 
-- `face-attendance-screen.svg` — 顔認証勤怠システムの画面写真またはモック
+- `face-attendance-screen.png` — 顔認証勤怠システムの実機画面
 - `face-attendance-architecture.svg` — Raspberry Piを中心としたシステム構成図
 - `kii-reader-screen.svg` — KiiReaderのiPhone／iPad画面
 - `receipt-ocr-screen.svg` — AI領収書OCRの確認画面
@@ -27,4 +27,3 @@ PNGへ変更する場合は、README内の拡張子も `.svg` から `.png` へ�
 - 実在する勤怠記録、領収書、顧客情報を使っていないか
 - 他社のロゴや著作物を無断掲載していないか
 - 画像を50%程度に縮小しても要点が読めるか
-

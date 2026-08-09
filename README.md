@@ -49,7 +49,7 @@ Raspberry Piを使った現場システムから、iPhone／iPadアプリ、OCR�
 
 ### 1. 顔認証 勤怠・入退室管理システム
 
-![顔認証勤怠システムの画面イメージ](images/face-attendance-screen.svg)
+![顔認証勤怠システムの実機画面](images/face-attendance-screen.png)
 
 #### 概要
 
