@@ -7,7 +7,7 @@
 **組込み開発30年以上の経験 × AI・画像処理・業務自動化**<br>
 Raspberry Piを使った現場システムから、iPhone／iPadアプリ、OCR業務ツールまで対応します。
 
-[![GitHub](https://img.shields.io/badge/GitHub-kyamafiddle60--wq-181717?style=for-the-badge&logo=github)](https://github.com/kyamafiddle60-wq)
+[![GitHub](https://img.shields.io/badge/GitHub-kiilab--tech-181717?style=for-the-badge&logo=github)](https://github.com/kiilab-tech)
 ![Available](https://img.shields.io/badge/ご相談受付中-個人・中小企業向け-2ea44f?style=for-the-badge)
 
 </div>
@@ -171,7 +171,7 @@ Raspberry Pi、USBカメラ、7インチタッチパネルを組み合わせた�
 
 ココナラ、クラウドワークス、ビザスク、noteなど、このページをご覧になったサービスのメッセージ機能からお気軽にご連絡ください。
 
-GitHubからは、[kyamafiddle60-wq のプロフィール](https://github.com/kyamafiddle60-wq)をご覧ください。
+GitHubからは、[kiilab-tech のプロフィール](https://github.com/kiilab-tech)をご覧ください。
 
 ご相談時に、次の3点が分かる範囲であるとスムーズです。
 
