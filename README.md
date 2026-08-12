@@ -113,7 +113,9 @@ Raspberry Pi、USBカメラ、7インチタッチパネルを組み合わせた�
 
 ### 3. AI領収書OCR・確認システム
 
-![AI領収書OCRシステムの画面イメージ](images/receipt-ocr-screen.svg)
+![AI領収書OCR・確認システムの原本画像と抽出結果](images/receipt-ocr-screen.jpg)
+
+<sub>※ 画面内の領収書は、ポートフォリオ掲載用に作成した架空データです。</sub>
 
 #### 概要
 
