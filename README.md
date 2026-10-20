@@ -172,7 +172,9 @@ iPhoneで撮ったレシートを、画像を読める生成AI(Claude API)で読
 
 `Python` `Claude API (Vision)` `Streamlit` `Pillow` `pytest` `GitHub Actions` `Google Apps Script`
 
-> 📂 ソースコード: [kiilab-tech/receiptpilot](https://github.com/kiilab-tech/receiptpilot)(デモは架空レシートで動作します)
+> ▶ **ブラウザで試せます**: [https://receiptpilot-demo.streamlit.app](https://receiptpilot-demo.streamlit.app)(架空レシートのお試し版。インストール不要)  
+> 💻 Mac 版は、ダブルクリックで起動できるアプリにしてあります(ターミナル不要)  
+> 📂 ソースコード: [kiilab-tech/receiptpilot](https://github.com/kiilab-tech/receiptpilot)
 
 ---
 
